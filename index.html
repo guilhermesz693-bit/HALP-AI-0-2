@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HELP AI</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="img/favIcon2.jpg" type="image/x-icon">
+    
+</head>
+
+<body>
+
+    <header>
+        <div class="topbar">
+            <span class="logo">HELP <span class="highlight">AI</span></span>
+            <img src="img/instagram (1).png" class="logo_instagram" alt="logo_instagram">
+            <a href="#" class="social">Siga-nos</a>
+            
+        </div>
+    </header>
+
+    <main>
+        
+        <section class="info">
+            <p><strong>Paciente:</strong> Nome do paciente</p>
+            <p><strong>Leito:</strong>Número do leito</p> 
+        </section>
+
+        <section class="camera-section">
+            <img src="img/Frame 2 (1).png" alt="Robo" class="robot">
+            <h2 id="status">CÂMERA INATIVA</h2>
+            <p class="privacy">Privacidade garantida</p>
+            <p class="hint">Acene ou clique para ativar a câmera</p>
+
+            <button id="cameraButton">
+                <img src="img/sem-camera.png" alt="Ativar câmera">
+            </button>
+            <video id="video" autoplay playsinline></video>
+        </section>
+    </main>
+
+    <footer>
+        <p class="p_copy">Copyright © 2025 HELP AI. Desenvolvido por Alunos de Engenharia de Software.</p>
+    </footer>
+
+ 
+</body>
+<script>
+    const button = document.getElementById('cameraButton');
+const video = document.getElementById('video');
+
+button.addEventListener('click', async () => {
+  try {
+    const stream = await navigator.mediaDevices.getUserMedia({ video: true });
+     const status = document.getElementById('status');
+    video.srcObject = stream;
+    video.style.display = 'block';
+    button.style.display = 'none';
+    status.textContent = 'CÂMERA ATIVA'
+    TextTrackList
+  } catch (err) {
+    alert('Não foi possível acessar a câmera.');
+    console.error(err);
+  }
+});
+</script>
+
+</html>

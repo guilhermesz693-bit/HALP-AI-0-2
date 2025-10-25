@@ -1,0 +1,157 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Poppins:wght@400;600&display=swap');
+
+:root {
+  --azul-escuro: #0D335E;
+  --azul-medio: #25B4E0;
+  --azul-claro: #6FE0FA;
+  --azul-quase-branco: #E0F8FC;
+  --cinza-escuro: #5B6C7C;
+  --branco: #FFFFFF;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background-color: var(--azul-quase-branco);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  color: var(--azul-escuro);
+}
+
+header {
+  width: 100%;
+  background: var(--azul-escuro);
+  color: var(--branco);
+  padding: 12px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.15);
+}
+
+.logo {
+  font-family: 'Archivo Black', sans-serif;
+  font-size: 26px;
+}
+
+.highlight {
+  color: var(--azul-medio);
+}
+
+.social {
+  color: #FFFFFF;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s;
+}
+.social:hover {
+  color: var(--branco);
+}
+
+.logo_instagram {
+   width: 15px;
+   height: 15px;
+   object-fit: contain;
+}
+.info {
+  margin: 20px 0;
+  background: var(--azul-claro);
+  color: var(--azul-escuro);
+  padding: 12px 20px;
+  width: 90%;
+  max-width: 480px;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.camera-section {
+  text-align: center;
+  background: var(--branco);
+  padding: 35px 95px;
+  border-radius: 16px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.1);
+  width: 90%;
+  max-width: 480px;
+  transition: all 0.3s ease;
+}
+
+.camera-section:hover {
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.15);
+}
+
+.robot {
+  width: 230px;
+  margin-bottom: 15px;
+  transition: transform 0.6s ease-in-out;
+
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+#status {
+  font-size: 22px;
+  color: var(--azul-escuro);
+}
+
+.privacy {
+  color: var(--cinza-escuro);
+  font-size: 14px;
+}
+
+.hint {
+  font-size: 14px;
+  color: var(--azul-medio);
+  margin-bottom: 16px;
+}
+
+#cameraButton {
+  background: var(--azul-medio);
+  border: none;
+  border-radius: 50%;
+  width: 50% 50%;
+  padding: 20%;
+  cursor: pointer;
+  transition: 0.3s;
+  box-shadow: 0 3px 10px rgba(37, 180, 224, 0.4);
+}
+
+#cameraButton:hover {
+  background: var(--azul-claro);
+  transform: scale(1.05);
+}
+
+#cameraButton img {
+  width: 60px;
+  filter: brightness(0) invert(1);
+}
+
+video {
+  display: none;
+  width: 100%;
+  margin-top: 20px;
+  border-radius: 10px;
+  border: 2px solid var(--azul-medio);
+}
+
+footer {
+  align-items: center;
+  margin: center;
+  color: #000;
+  text-align: center;
+  padding: 10px;
+  font-size: 10px;
+}
